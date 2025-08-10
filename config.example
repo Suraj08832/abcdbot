@@ -1,0 +1,16 @@
+# Telegram Bot Configuration
+# Get your bot token from @BotFather on Telegram
+BOT_TOKEN=your_telegram_bot_token_here
+
+# Heroku API Configuration
+# This is the API endpoint for YouTube audio processing
+API_BASE_URL=https://onemoretry-25906a9264a7.herokuapp.com
+API_KEY=zefron@123
+
+
+
+# Optional: Debug mode (set to true for development)
+DEBUG=false
+
+# Optional: Log level (DEBUG, INFO, WARNING, ERROR)
+LOG_LEVEL=INFO

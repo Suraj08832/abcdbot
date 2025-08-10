@@ -1,0 +1,31 @@
+{
+  "name": "YouTube Music Downloader Bot",
+  "description": "A Telegram bot that downloads and sends YouTube audio files",
+  "repository": "https://github.com/yourusername/youtube-music-bot",
+  "keywords": ["python", "telegram", "bot", "youtube", "music", "downloader"],
+  "env": {
+    "BOT_TOKEN": {
+      "description": "Your Telegram Bot Token",
+      "required": true
+    },
+    "API_BASE_URL": {
+      "description": "Heroku API Base URL for YouTube downloads",
+      "required": true
+    },
+    "API_KEY": {
+      "description": "API Key for authentication",
+      "required": true
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    }
+  ],
+  "formation": {
+    "worker": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  }
+}
